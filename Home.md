@@ -1,7 +1,7 @@
 ![How We Develop](https://github.com/simonmittag/jabba/blob/master/images/how_we_develop.png)
 
 # Achuta
-Welcome to the Jabba getting started page for contributors! You are reading the first draft of this document. If you made it here, we'd definitely like to hear from you! This isn't an installation guide, and if you are not sure you're probably looking for the [readme](https://github.com/simonmittag/jabba/blob/master/ReadMe.Md) instead. 
+Welcome to the Jabba getting started page for contributors! You are reading the first draft of this document. We do need people to contribute time and are accepting developers. If you made it here, we'd definitely [like to hear from you]((https://github.com/simonmittag/jabba/issues/new/choose)). This isn't an installation guide, and if you are not sure you're probably looking for the [readme](https://github.com/simonmittag/jabba/blob/master/ReadMe.Md) instead. 
 
 ## Releases
 Jabba hasn't seen a public release and it is early days. Expect things to change quickly.
@@ -17,11 +17,11 @@ We use CircleCi to build the project. The best place to start is the [config fil
 >brew install circleci
 
 ### Unit Tests
-This is simply a wrapper around golang built-in unit tests. We use unit tests for go functions. There is no state and no external dependencies. Unit tests are the basis for code coverage.
+This is simply a wrapper around golang built-in unit tests. We use unit tests for go functions. There is no state and no external dependencies as in no running Jabba instance or upstream servers. Do not assume anything is available other than what you find on $GOPATH. Unit tests are the basis for code coverage.
 > circleci local execute --job unit
 
 ### Integration Tests
-Jabba runs inside Docker for integration testing. These tests use golang's net package to hit the server with real payloads. Jabba is a proxy and needs an upstream server to act as an intermediate for. This is set-up with the integration workflow:
+Jabba runs inside Docker for integration testing. These tests use golang's net package to hit the server with real payloads. Jabba is a proxy and needs an upstream server to act as an intermediate for. In fact, it needs an [untrustworthy upstream server](https://github.com/simonmittag/mse6) so we can integration test some of Jabba's recovery features This is set-up with the integration workflow:
 > circleci local execute --job integration
 
 ### Performance Tests
