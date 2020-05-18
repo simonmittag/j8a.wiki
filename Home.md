@@ -7,7 +7,7 @@ Welcome to the Jabba getting started page for contributors! You are reading the 
 Jabba hasn't seen a public release and it is early days. Expect things to change quickly.
 
 ## Issues
-Jabba uses Github issue tracking for all feature and bug requests. You can [create](https://github.com/simonmittag/jabba/issues/new/choose) issues which will be triaged by a team member.
+Jabba uses Github issue tracking for all feature and bug requests. You can [create](https://github.com/simonmittag/jabba/issues/new/choose) issues which will be triaged by a team member. Currently that's Simon and he's going to be delighted if you would like to assist.
 
 ## Branching
 Feature branching. Developers push to private branches and raise pull requests to master. If you want to raise a pull request as a non-project member, please fork the repository.
