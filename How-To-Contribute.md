@@ -1,4 +1,3 @@
-# How To Contribute
 ![How To Contribute](https://github.com/simonmittag/jabba/blob/master/images/contribute.png)
 
 Welcome to the Jabba getting started page for contributors! You are reading the first draft of this document. We do need people to contribute and welcome feedback. Contributions can be anything, really. Feature ideas, bugfixes, help with specs or documentation. If you made it here, we'd definitely [like to hear from you](https://github.com/simonmittag/jabba/issues/new/choose). This isn't an installation guide, and if you are not sure you're probably looking for the [readme](https://github.com/simonmittag/jabba/blob/master/ReadMe.Md) instead. 
