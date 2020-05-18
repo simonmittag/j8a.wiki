@@ -1,6 +1,6 @@
-![How We Develop](https://github.com/simonmittag/jabba/blob/master/images/how_we_develop.png)
+# How To Contribute
+![How To Contribute](https://github.com/simonmittag/jabba/blob/master/images/how_we_develop.png)
 
-# Achuta
 Welcome to the Jabba getting started page for contributors! You are reading the first draft of this document. We do need people to contribute and welcome feedback. If you made it here, we'd definitely [like to hear from you](https://github.com/simonmittag/jabba/issues/new/choose). This isn't an installation guide, and if you are not sure you're probably looking for the [readme](https://github.com/simonmittag/jabba/blob/master/ReadMe.Md) instead. 
 
 ## Releases
