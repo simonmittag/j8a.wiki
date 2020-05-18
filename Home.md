@@ -1,7 +1,7 @@
 ![How We Develop](https://github.com/simonmittag/jabba/blob/master/images/how_we_develop.png)
 
 # Achuta
-Welcome to the Jabba getting started page for contributors! You are reading the first draft of this document. We do need people to contribute time and are accepting developers. If you made it here, we'd definitely [like to hear from you](https://github.com/simonmittag/jabba/issues/new/choose). This isn't an installation guide, and if you are not sure you're probably looking for the [readme](https://github.com/simonmittag/jabba/blob/master/ReadMe.Md) instead. 
+Welcome to the Jabba getting started page for contributors! You are reading the first draft of this document. We do need people to contribute and welcome feedback. If you made it here, we'd definitely [like to hear from you](https://github.com/simonmittag/jabba/issues/new/choose). This isn't an installation guide, and if you are not sure you're probably looking for the [readme](https://github.com/simonmittag/jabba/blob/master/ReadMe.Md) instead. 
 
 ## Releases
 Jabba hasn't seen a public release and it is early days. Expect things to change quickly.
@@ -10,14 +10,14 @@ Jabba hasn't seen a public release and it is early days. Expect things to change
 Jabba uses Github issue tracking for all feature and bug requests. You can [create](https://github.com/simonmittag/jabba/issues/new/choose) issues which will be triaged by a team member.
 
 ## Branching
-The project uses feature branching. Developers push to private branches and raise pull requests to master. If you want to raise a pull request as a non-project member, please fork the repository.
+Feature branching. Developers push to private branches and raise pull requests to master. If you want to raise a pull request as a non-project member, please fork the repository.
 
 ## Build&Test
-We use CircleCi to build the project. The best place to start is the [config file](https://github.com/simonmittag/jabba/blob/master/.circleci/config.yml) and installing the cli to run locally
+CircleCi builds the project. The best place to start is the [config file](https://github.com/simonmittag/jabba/blob/master/.circleci/config.yml) and installing the cli to run locally
 >brew install circleci
 
 ### Unit Tests
-This is simply a wrapper around golang built-in unit tests. We use unit tests for go functions. There is no state and no external dependencies as in no running Jabba instance or upstream servers. Do not assume anything is available other than what you find on $GOPATH. Unit tests are the basis for code coverage.
+Simply a wrapper around golang built-in unit tests. We use unit tests to cover internal server functions. There is no state and no external dependencies as in no running Jabba instance or upstream servers. Do not assume anything is available other than what you find on $GOPATH. Unit tests are the basis for code coverage.
 > circleci local execute --job unit
 
 ### Integration Tests
