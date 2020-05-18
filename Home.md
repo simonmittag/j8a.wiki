@@ -1,7 +1,7 @@
 ![How We Develop](https://github.com/simonmittag/jabba/blob/master/images/how_we_develop.png)
 
 # Achuta
-Welcome to the Jabba getting started page for contributors! You are reading the first draft of this document. We do need people to contribute time and are accepting developers. If you made it here, we'd definitely [like to hear from you]((https://github.com/simonmittag/jabba/issues/new/choose)). This isn't an installation guide, and if you are not sure you're probably looking for the [readme](https://github.com/simonmittag/jabba/blob/master/ReadMe.Md) instead. 
+Welcome to the Jabba getting started page for contributors! You are reading the first draft of this document. We do need people to contribute time and are accepting developers. If you made it here, we'd definitely [like to hear from you](https://github.com/simonmittag/jabba/issues/new/choose). This isn't an installation guide, and if you are not sure you're probably looking for the [readme](https://github.com/simonmittag/jabba/blob/master/ReadMe.Md) instead. 
 
 ## Releases
 Jabba hasn't seen a public release and it is early days. Expect things to change quickly.
