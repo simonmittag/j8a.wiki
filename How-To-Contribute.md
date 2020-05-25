@@ -3,13 +3,13 @@
 Welcome to the Jabba getting started page for contributors! You are reading the first draft of this document. We do need people to contribute and welcome feedback. Contributions can be anything, really. Feature ideas, bugfixes, help with specs or documentation. If you made it here, we'd definitely [like to hear from you](https://github.com/simonmittag/jabba/issues/new/choose). This isn't an installation guide, and if you are not sure you're probably looking for the [readme](https://github.com/simonmittag/jabba/blob/master/ReadMe.Md) instead. 
 
 ## Releases
-Jabba hasn't seen a public release and it is early days. Expect things to change quickly. For an overview of what needs to happen before a release will be carved out, have a look at [project milestones](https://github.com/simonmittag/jabba/milestones)
+Jabba hasn't seen a public release and it is early days. Expect things to change quickly. For an overview of what needs to happen before a release will be carved out, have a look at [project milestones]. (https://github.com/simonmittag/jabba/milestones) Internal Alpha releases are tagged with git on the master branch with an update to the internal software version. Versioning of releases follows semantic versioning, i.e. v0.3.1 
 
 ## Issues
 Jabba uses Github issue tracking for all feature and bug requests. You can [create](https://github.com/simonmittag/jabba/issues/new/choose) issues which will be triaged by a team member. Currently Jabba is a one-man band, maintained by the owner of this github repository.
 
 ## Branching
-Feature branching. Changes are pushed to private branches and then raise pull requests to master. If you want to raise a pull request as a non-project member, please fork the repository.
+Jabba employs a simple feature branching model until the time of public release. New features are branched away from master onto a separate branch, named "f-nn" after their github issue number. Once development is complete, a Github pull request is issued. Note the version number of Jabba should not be updated on feature branches. Circleci jobs should pass before a pull request is considered for merging. Feature branches should be deleted remotely after merging pull requests. 
 
 ## Build&Test
 CircleCi builds the project. The best place to start is the [config file](https://github.com/simonmittag/jabba/blob/master/.circleci/config.yml) and installing the cli to run locally
