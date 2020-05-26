@@ -1,9 +1,11 @@
 ![How To Contribute](https://github.com/simonmittag/jabba/blob/master/images/contribute.png)
 
-Welcome to the Jabba getting started page for contributors! You are reading the first draft of this document. We do need people to contribute and welcome feedback. Contributions can be anything, really. Feature ideas, bugfixes, help with specs or documentation. If you made it here, we'd definitely [like to hear from you](https://github.com/simonmittag/jabba/issues/new/choose). This isn't an installation guide, and if you are not sure you're probably looking for the [readme](https://github.com/simonmittag/jabba/blob/master/ReadMe.Md) instead. 
+Welcome to the Jabba getting started page for contributors! Jabba is a high performing TLS reverse proxy written in golang.  We do need people to contribute and welcome feedback. Contributions can be anything, really. Feature ideas, bugfixes, help with specs or documentation. If you made it here, we'd definitely [like to hear from you](https://github.com/simonmittag/jabba/issues/new/choose). 
 
 ## Releases
-Jabba hasn't seen a public release and it is early days. Expect things to change quickly. For an overview of what needs to happen before a release will be carved out, have a look at [project milestones](https://github.com/simonmittag/jabba/milestones). Internal Alpha releases are tagged with git on the master branch with an update to the internal software version. Versioning of releases follows semantic versioning, i.e. `v0.3.1`
+Jabba is not feature complete for production operation at the time of writing this guide. It is early days. Expect things to change quickly. For an overview of what needs to happen before a release will be carved out, have a look at [project milestones](https://github.com/simonmittag/jabba/milestones). 
+
+The project does tag internal alpha releases using git on the master branch with an update to the internal software version. Versioning of releases follows semantic versioning, i.e. `v0.3.1`
 
 ## Issues
 Jabba uses Github issue tracking for all feature and bug requests. You can [create](https://github.com/simonmittag/jabba/issues/new/choose) issues which will be triaged by a team member. Currently Jabba is a one-man band, maintained by the owner of this github repository.
