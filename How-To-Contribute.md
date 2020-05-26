@@ -1,38 +1,46 @@
 ![How To Contribute](https://github.com/simonmittag/jabba/blob/master/images/contribute.png)
 
-Welcome to the Jabba getting started page for contributors! Jabba is a high performing TLS reverse proxy written in golang.  We do need people to contribute and welcome feedback. Contributions can be anything, really. Feature ideas, bugfixes, help with specs or documentation. If you made it here, we'd definitely [like to hear from you](https://github.com/simonmittag/jabba/issues/new/choose). 
+Welcome to the Jabba getting started page for contributors! Jabba is a high performing TLS reverse proxy written in golang, in the making.  We do need people to contribute and welcome feedback. Contributions can be anything, really. Feature ideas, bugfixes, help with specs or documentation. If you made it here, we'd definitely [like to hear from you](https://github.com/simonmittag/jabba/issues/new/choose). You may want to try [run the server locally](https://github.com/simonmittag/jabba/blob/master/ReadMe.Md) at this point in time.
 
 ## Releases
-Jabba is not feature complete for production operation at the time of writing this guide. It is early days. Expect things to change quickly. For an overview of what needs to happen before a release will be carved out, have a look at [project milestones](https://github.com/simonmittag/jabba/milestones). 
+Jabba is not feature complete for production operation at the time of writing this guide. It is early days, so expect things to change quickly. For an overview of what needs to happen before a release will be carved out, have a look at [project milestones](https://github.com/simonmittag/jabba/milestones). 
 
 The project does tag internal alpha releases using git on the master branch with an update to the internal software version. Versioning of releases follows semantic versioning, i.e. `v0.3.1`
 
 ## Issues
-Jabba uses Github issue tracking for all feature and bug requests. You can [create](https://github.com/simonmittag/jabba/issues/new/choose) issues which will be triaged by a team member. Currently Jabba is a one-man band, maintained by the owner of this github repository.
+Jabba uses Github issue tracking for all feature and bug requests. You can [create](https://github.com/simonmittag/jabba/issues/new/choose) issues which will be triaged by a team member. Currently the Jabba team is a one-man band, maintained by the owner of this github repository, so please be patient with responses.
 
 ## Branching
-Jabba employs a simple feature branching model until the time of public release. New features are branched away from master onto a separate branch, named "f-nn" after their github issue number. Once development is complete, a Github pull request is issued. Note the version number of Jabba should not be updated on feature branches. Circleci jobs should pass before a pull request is considered for merging. Feature branches should be deleted remotely after merging pull requests. 
+Jabba employs a simple feature branching model for the time being. New features are branched away from master onto a separate branch, named "f-nn" after their github issue number. Once development is complete, a Github pull request is issued. Note the version number of Jabba should not be updated on feature branches. Circleci jobs should pass before a pull request is considered for merging. Feature branches should be deleted remotely after merging pull requests. 
 
 ## Build&Test
-CircleCi builds the project. The best place to start is the [config file](https://github.com/simonmittag/jabba/blob/master/.circleci/config.yml) and installing the cli to run locally
+We use CircleCi to build and test the project. The best place to start is the [config file](https://github.com/simonmittag/jabba/blob/master/.circleci/config.yml) and installing the cli to run locally
 ```bash
 brew install circleci
 ```
 
 ### Unit Tests
-Simply a wrapper around golang built-in unit tests. The project makes use of unit tests to cover internal server functions. There is no state and no external dependencies as in no running Jabba instance or upstream servers. Do not assume anything is available other than what you find on $GOPATH. Unit tests are the basis for code coverage.
+We use golang unit tests for all methods wherever practicable and where no external system dependencies are present. Unit tests should not assume any external environment other than what may be found inside the committed artefacts within the project's GIT repository and on it's $GOPATH. Golang may execute unit tests in parallel, so please consider this before mutating global variables within test scope, especially when it comes to initialising your test environment. Test coverage of all server functions is monitored using [code climate](https://codeclimate.com/github/simonmittag/jabba).
+
+Run unit tests locally
 ```bash
 circleci local execute --job unit
 ```
 
 ### Integration Tests
-Jabba runs inside Docker for integration testing. These tests use golang's net package to hit the server with real payloads. Jabba is a proxy and needs an upstream server to act as an intermediate for. In fact, it needs an [untrustworthy upstream server](https://github.com/simonmittag/mse6) so integration tests can tease out some of Jabba's recovery features This is set-up with the integration workflow:
+Jabba runs inside Docker for integration testing. These tests use golang's net package to hit the server with real payloads. Jabba is a proxy and needs an upstream server to act as an intermediate for. In fact, it needs an [untrustworthy upstream server](https://github.com/simonmittag/mse6) so integration tests can tease out some of Jabba's recovery features This is set-up with the integration workflow.
+
+Use integration tests where unit tests do not work, i.e. you positively rely on an upstream server being present to test, i.e. a timeout scenario. Integration tests are not a replacement for unit tests, they complement unit tests.
+
+Run integration tests locally
 ```bash
 circleci local execute --job integration
 ```
 
 ### Performance Tests
-Jabba runs inside a similar Docker container for performance testing. CircleCi then launches [wrk](https://github.com/wg/wrk) to run real loads against a running instance. One of Jabba's design goals is speed, so this CirceCI workflow has been created from the ground up to accompany all upcoming development.
+One of Jabba's design goals is to be a high performing server. Jabba runs inside a Docker container for automated performance testing to produce longitudinal data upon code changes. This job is also launched via CircleCi, using [wrk](https://github.com/wg/wrk) to run real loads against a running instance. 
+
+Run performance tests locally
 ```bash
-circleci local execute --job performance
+circleci local execute --job localperformance
 ```
