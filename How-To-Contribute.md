@@ -1,6 +1,6 @@
 ![How To Contribute](https://github.com/simonmittag/jabba/blob/master/images/contribute.png)
 
-Welcome to the Jabba getting started page for contributors! Jabba is a high performing TLS reverse proxy written in golang, in the making.  We do need people to contribute and welcome feedback. Contributions can be anything, really. Feature ideas, bugfixes, help with specs or documentation. If you made it here, we'd definitely [like to hear from you](https://github.com/simonmittag/jabba/issues/new/choose). You may want to try [run the server locally](https://github.com/simonmittag/jabba/blob/master/ReadMe.Md) at this point in time.
+Welcome to the Jabba getting started page for contributors! Jabba is a high performing TLS reverse proxy written in golang. It is a software product in the making. We do need people to contribute and welcome feedback. Contributions can be anything, really. Feature ideas, bugfixes, help with specs or documentation. If you made it here, we'd definitely [like to hear from you](https://github.com/simonmittag/jabba/issues/new/choose). You may want to try [run the server locally](https://github.com/simonmittag/jabba/blob/master/ReadMe.Md) at this point in time.
 
 ## Releases
 Jabba is not feature complete for production operation at the time of writing this guide. It is early days, so expect things to change quickly. For an overview of what needs to happen before a release will be carved out, have a look at [project milestones](https://github.com/simonmittag/jabba/milestones). 
@@ -11,7 +11,9 @@ The project does tag internal alpha releases using git on the master branch with
 Jabba uses Github issue tracking for all feature and bug requests. You can [create](https://github.com/simonmittag/jabba/issues/new/choose) issues which will be triaged by a team member. Currently the Jabba team is a one-man band, maintained by the owner of this github repository, so please be patient with responses.
 
 ## Branching
-Jabba employs a simple feature branching model for the time being. New features are branched away from master onto a separate branch, named "f-nn" after their github issue number. Once development is complete, a Github pull request is issued. Note the version number of Jabba should not be updated on feature branches. Circleci jobs should pass before a pull request is considered for merging. Feature branches should be deleted remotely after merging pull requests. 
+Jabba employs a simple feature branching model for the time being. New features are branched away from master onto a separate branch, named "f-nn" after their github issue number. Once development is complete, a Github pull request is issued. Note the version number of Jabba should not be updated on feature branches. Circleci jobs should pass before a pull request is considered for merging. Feature branches should be deleted remotely after merging pull requests.
+
+We understand that time is money and you may want to "show not tell" us about your feature proposal. Feel free to fork the  repository and raise a pull request against this one with your changes. We do ask that you [raise a ticket](https://github.com/simonmittag/jabba/issues/new/choose) to accompany your changes, detailing their intent. 
 
 ## Build&Test
 We use CircleCi to build and test the project. The best place to start is the [config file](https://github.com/simonmittag/jabba/blob/master/.circleci/config.yml) and installing the cli to run locally
