@@ -2,6 +2,17 @@
 
 Welcome to the Jabba getting started page for contributors! Jabba is a high performing TLS reverse proxy written in golang. It is a software product in the making. We do need people to contribute and welcome feedback. Contributions can be anything, really. Feature ideas, bugfixes, help with specs or documentation. If you made it here, we'd definitely [like to hear from you](https://github.com/simonmittag/jabba/issues/new/choose). You may want to try [run the server locally](https://github.com/simonmittag/jabba/blob/master/ReadMe.Md) at this point in time.
 
+## Background Reading
+Implementing a proxy server requires knowledge of golang language fundamentals and the HTTP specification. You may find the below useful:
+
+* [RFC7231](https://tools.ietf.org/html/rfc7231)
+* [Overview of HTTP response codes](https://evertpot.com/)
+* [Guide on HTTP timeouts by Filippo Valsorda](https://blog.cloudflare.com/the-complete-guide-to-golang-net-http-timeouts/)
+* [Context cancellation in golang HTTP](https://ieftimov.com/post/make-resilient-golang-net-http-servers-using-timeouts-deadlines-context-cancellation/)
+* [CA's in golang](https://shaneutt.com/blog/golang-ca-and-signed-cert-go/)
+* [MaxBytesReader in golang](https://golang.org/pkg/net/http/#MaxBytesReader)
+  
+
 ## Releases
 Jabba is not feature complete for production operation at the time of writing this guide. It is early days, so expect things to change quickly. For an overview of what needs to happen before a release will be carved out, have a look at [project milestones](https://github.com/simonmittag/jabba/milestones). 
 
