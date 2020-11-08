@@ -3,14 +3,17 @@
 Welcome to the Jabba getting started page for contributors! Jabba is a high performing TLS reverse proxy written in golang. It is a software product in the making. We do need people to contribute and welcome feedback. Contributions can be anything, really. Feature ideas, bugfixes, help with specs or documentation. If you made it here, we'd definitely [like to hear from you](https://github.com/simonmittag/jabba/issues/new/choose). You may want to try [run the server locally](https://github.com/simonmittag/jabba/blob/master/ReadMe.Md) at this point in time.
 
 ## Background Reading
-Implementing a proxy server requires knowledge of golang language fundamentals and IETF specifications. You may find the below useful:
+Implementing a proxy server requires knowledge of layer 3/4 network programming and internet standard specifications. You may find the below useful:
 
+### IETF
 * [RFC7230: Hypertext Transfer Protocol (HTTP/1.1): Message Syntax and Routing](https://tools.ietf.org/html/rfc7230)
 * [RFC7231: Hypertext Transfer Protocol (HTTP/1.1): Semantics and Content](https://tools.ietf.org/html/rfc7231)
 * [RFC7518: JSON Web Algorithms (JWA)](https://tools.ietf.org/html/rfc7518)
 * [RFC5208: Public-Key Cryptography Standards (PKCS) #8: Private-Key Information Syntax Specification Version 1.2](https://tools.ietf.org/html/rfc5208)
 * [RFC8017: PKCS #1: RSA Cryptography Specifications Version 2.2](https://tools.ietf.org/html/rfc8017)
 * [Overview of HTTP response codes](https://evertpot.com/)
+
+### Golang
 * [Guide on HTTP timeouts by Filippo Valsorda](https://blog.cloudflare.com/the-complete-guide-to-golang-net-http-timeouts/)
 * [Context cancellation in golang HTTP](https://ieftimov.com/post/make-resilient-golang-net-http-servers-using-timeouts-deadlines-context-cancellation/)
 * [CA's in golang](https://shaneutt.com/blog/golang-ca-and-signed-cert-go/)
@@ -18,12 +21,10 @@ Implementing a proxy server requires knowledge of golang language fundamentals a
   
 
 ## Releases
-Jabba is not feature complete for production operation at the time of writing this guide. It is early days, so expect things to change quickly. For an overview of what needs to happen before a release will be carved out, have a look at [project milestones](https://github.com/simonmittag/jabba/milestones). 
-
-The project does tag internal alpha releases using git on the master branch with an update to the internal software version. Versioning of releases follows semantic versioning, i.e. `v0.3.1`
+Jabba is alpha grade software at time of writing this guide. Have a look at [project milestones](https://github.com/simonmittag/jabba/milestones) to get a sense of feature completeness. The project does tag internal alpha releases using git on the master branch with an update to the internal software version. Versioning of releases follows semantic versioning, i.e. `v0.3.1`
 
 ## Issues
-Jabba uses Github issue tracking for all feature and bug requests. You can [create](https://github.com/simonmittag/jabba/issues/new/choose) issues which will be triaged by a team member. Currently the Jabba team is a one-man band, maintained by the owner of this github repository, so please be patient with responses.
+Jabba uses Github issue tracking for all feature and bug requests. You can [create](https://github.com/simonmittag/jabba/issues/new/choose) issues which will be triaged by a team member. 
 
 ## Branching
 Jabba employs a simple feature branching model for the time being. New features are branched away from master onto a separate branch, named "f-nn" after their github issue number. Once development is complete, a Github pull request is issued. Note the version number of Jabba should not be updated on feature branches. Circleci jobs should pass before a pull request is considered for merging. Feature branches should be deleted remotely after merging pull requests.
