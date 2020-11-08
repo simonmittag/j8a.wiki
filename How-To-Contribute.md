@@ -5,7 +5,9 @@ Welcome to the Jabba getting started page for contributors! Jabba is a high perf
 ## Background Reading
 Implementing a proxy server requires knowledge of golang language fundamentals and IETF specifications. You may find the below useful:
 
+* [RFC7230: Hypertext Transfer Protocol (HTTP/1.1): Message Syntax and Routing](https://tools.ietf.org/html/rfc7230)
 * [RFC7231: Hypertext Transfer Protocol (HTTP/1.1): Semantics and Content](https://tools.ietf.org/html/rfc7231)
+* [RFC7518: JSON Web Algorithms (JWA)](https://tools.ietf.org/html/rfc7518)
 * [RFC5208: Public-Key Cryptography Standards (PKCS) #8: Private-Key Information Syntax Specification Version 1.2](https://tools.ietf.org/html/rfc5208)
 * [RFC8017: PKCS #1: RSA Cryptography Specifications Version 2.2](https://tools.ietf.org/html/rfc8017)
 * [Overview of HTTP response codes](https://evertpot.com/)
