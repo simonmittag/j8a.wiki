@@ -12,6 +12,7 @@ Implementing a proxy server requires knowledge of layer 3/4 network programming 
 * [RFC7518: JSON Web Algorithms (JWA)](https://tools.ietf.org/html/rfc7518)
 * [RFC5208: Public-Key Cryptography Standards (PKCS) #8: Private-Key Information Syntax Specification Version 1.2](https://tools.ietf.org/html/rfc5208)
 * [RFC8017: PKCS #1: RSA Cryptography Specifications Version 2.2](https://tools.ietf.org/html/rfc8017)
+* [RFC1952: Gzip File Format Specification 4.3](https://tools.ietf.org/html/rfc1952)
 * [Overview of HTTP response codes](https://evertpot.com/)
 
 ### Golang
