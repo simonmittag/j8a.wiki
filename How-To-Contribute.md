@@ -14,6 +14,7 @@ Implementing a proxy server requires knowledge of layer 3/4 network programming 
 * [RFC8017: PKCS #1: RSA Cryptography Specifications Version 2.2](https://tools.ietf.org/html/rfc8017)
 * [RFC1952: Gzip File Format Specification 4.3](https://tools.ietf.org/html/rfc1952)
 * [RFC6455: The Websocket Protocol](https://tools.ietf.org/html/rfc6455)
+* [RFC7692: Compression Extensions For Websocket](https://datatracker.ietf.org/doc/html/rfc7692)
 * [Overview of HTTP response codes](https://evertpot.com/)
 
 ### Golang
