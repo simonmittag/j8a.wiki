@@ -25,7 +25,7 @@ Implementing a proxy server requires knowledge of layer 3/4 network programming 
   
 
 ## Releases
-J8a is beta grade software at time of writing this guide. Have a look at [project milestones](https://github.com/simonmittag/j8a/milestones) to get a sense of feature completeness. The project does tag releases using git on the master branch with an update to the internal software version. Versioning of releases follows semantic versioning, i.e. `v0.7.5`
+J8a is production grade software. Have a look at [project milestones](https://github.com/simonmittag/j8a/milestones) to get a sense of feature completeness. The project does tag releases using git on the master branch with an update to the internal software version. Versioning of releases follows semantic versioning, i.e. `v0.7.5`
 
 ## Issues
 We use Github issue tracking for all feature and bug requests. You can [create](https://github.com/simonmittag/j8a/issues/new/choose) issues which will be triaged by a team member. 
