@@ -16,14 +16,15 @@ Implementing a proxy server requires knowledge of layer 3/4 network programming 
 * [RFC1952: Gzip File Format Specification 4.3](https://tools.ietf.org/html/rfc1952)
 * [RFC6455: The Websocket Protocol](https://tools.ietf.org/html/rfc6455)
 * [RFC7692: Compression Extensions For Websocket](https://datatracker.ietf.org/doc/html/rfc7692)
-* [Overview of HTTP response codes](https://evertpot.com/)
 
 ### Golang
 * [Guide on HTTP timeouts by Filippo Valsorda](https://blog.cloudflare.com/the-complete-guide-to-golang-net-http-timeouts/)
 * [Context cancellation in golang HTTP](https://ieftimov.com/post/make-resilient-golang-net-http-servers-using-timeouts-deadlines-context-cancellation/)
 * [CA's in golang](https://shaneutt.com/blog/golang-ca-and-signed-cert-go/)
 * [MaxBytesReader in golang](https://golang.org/pkg/net/http/#MaxBytesReader)
-  
+
+### Other
+* [Overview of HTTP response codes](https://evertpot.com/)  
 
 ## Releases
 J8a is production grade software since version 0.7. Have a look at [project milestones](https://github.com/simonmittag/j8a/milestones) to get a sense of upcoming features. The project does tag releases using git on the master branch with an update to the internal software version. Versioning of releases follows semantic versioning, i.e. `v0.7.5`
