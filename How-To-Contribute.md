@@ -16,6 +16,7 @@ Implementing a proxy server requires knowledge of layer 3/4 network programming 
 * [RFC1952: Gzip File Format Specification 4.3](https://tools.ietf.org/html/rfc1952)
 * [RFC6455: The Websocket Protocol](https://tools.ietf.org/html/rfc6455)
 * [RFC7692: Compression Extensions For Websocket](https://datatracker.ietf.org/doc/html/rfc7692)
+* [RFC8555: Automatic Certificate Management Environment](https://datatracker.ietf.org/doc/html/rfc8555)
 
 ### Golang
 * [Guide on HTTP timeouts by Filippo Valsorda](https://blog.cloudflare.com/the-complete-guide-to-golang-net-http-timeouts/)
