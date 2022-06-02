@@ -57,9 +57,9 @@ J8a runs inside Docker for integration testing. These tests use golang's net pac
 
 Use integration tests where unit tests do not work, i.e. you positively rely on an upstream server being present to test, i.e. a timeout scenario. Integration tests are not a replacement for unit tests, they complement unit tests.
 
-Run integration tests locally
+Run integration tests locally (multiple targets see ./circleci/config.yml)
 ```bash
-circleci local execute --job integration
+circleci local execute --job integrationConnection
 ```
 
 ### Performance Tests
