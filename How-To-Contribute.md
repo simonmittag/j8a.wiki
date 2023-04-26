@@ -19,6 +19,7 @@ Implementing a proxy server requires knowledge of layer 3/4 network programming 
 * [RFC8555: Automatic Certificate Management Environment](https://datatracker.ietf.org/doc/html/rfc8555)
 * [RFC9110: HTTP Semantics](https://datatracker.ietf.org/doc/html/rfc9110)
 * [RFC952: DOD Internet Host Table Specification](https://datatracker.ietf.org/doc/html/rfc952)
+* [RFC1123: Requirements For Internet Hosts](https://datatracker.ietf.org/doc/html/rfc1123)
 * [RFC5890: Internationalized Domain Names for Applications (IDNA)](https://www.rfc-editor.org/rfc/rfc5890)
 
 ### Golang
